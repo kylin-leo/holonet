@@ -1,8 +1,8 @@
 # holonet
 solving inverse problem in holography(Keras version)
 
-The source code of the papers "Physics-based Holo-Net for three-dimensional imaging" and "Holographic 3D particle imaging with model-based deep network".
+The original source code of the papers "Physics-based Holo-Net for three-dimensional imaging" and "Holographic 3D particle imaging with model-based deep network".
 
-`If an individual lacks a solid understanding of even linear convolution, she is generally not qualified to be referred to as optical holography researchers, especially as independent researchers. She is limited to merely replicating others' code and unable to make original contributions to the field.`
+`Anyone lacking a solid understanding of even linear convolution is hardly qualified to be called an independent optical holography researcher—limited to merely replicating others' code rather than making original contributions to the field.`
 
 
